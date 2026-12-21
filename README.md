@@ -60,3 +60,11 @@ curl -fsSL [https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md](htt
 Gemini / Any Chat-Based Agent
 With Skills support (such as Gemini): Upload SKILL.md directly in the Skills Manager UI (or ask your agent to save it as a skill).
 Without Skills support: Attach SKILL.md to your chat or paste its contents into your custom/system instructions.
+
+Contributing
+
+Contributions are welcome. See CONTRIBUTING.md for guidelines on improving prompts, overlay UX patterns, and cross-agent compatibility, or open an issue at github.com/Soondo1/show-me/issues.
+
+License
+
+Released under the MIT License by Soondo Mutewa. Repository: github.com/Soondo1/show-me.
