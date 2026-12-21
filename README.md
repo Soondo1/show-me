@@ -1,6 +1,4 @@
 # show-me
-Visual counterpart to grill-me: an agent skill that locks in app, website, and branding direction via pop-up visual rounds, lightbox expand, and live tweak loops.  Suggested topics: agent-skill, ai-agents, design-tools, ui-ux, prototyping, open-source
-# show-me
 
 [https://img.shields.io/badge/License-MIT-blue.svg]
 
@@ -34,7 +32,31 @@ Visual counterpart to grill-me: an agent skill that locks in app, website, and b
 
 `show-me` is a single self-contained `SKILL.md` file with zero external dependencies or vendor lock-in.
 
-Clone the repository or pull `SKILL.md` directly:
+### Option 1: Clone or Download Directly
+
+Clone the repository:
 
 ```bash
 git clone [https://github.com/Soondo1/show-me.git](https://github.com/Soondo1/show-me.git)
+```
+Or download just SKILL.md:
+curl -fsSL [https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md](https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md) -o SKILL.md
+
+Option 2: Install into Your Agent
+Claude Code
+
+Global install (available in all projects):
+mkdir -p ~/.claude/skills/show-me
+curl -fsSL [https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md](https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md) -o ~/.claude/skills/show-me/SKILL.md
+
+Antigravity
+mkdir -p .agent/skills/show-me
+curl -fsSL [https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md](https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md) -o .agent/skills/show-me/SKILL.md
+
+OpenAI Codex CLI
+mkdir -p ~/.codex/skills/show-me
+curl -fsSL [https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md](https://raw.githubusercontent.com/Soondo1/show-me/main/SKILL.md) -o ~/.codex/skills/show-me/SKILL.md
+
+Gemini / Any Chat-Based Agent
+With Skills support (such as Gemini): Upload SKILL.md directly in the Skills Manager UI (or ask your agent to save it as a skill).
+Without Skills support: Attach SKILL.md to your chat or paste its contents into your custom/system instructions.
