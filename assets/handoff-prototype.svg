@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Final Handoff: 2-Screen Parla Swiss Civic Prototype Preview">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="329" rx="14" fill="#111318" stroke="#2A2F3A"/>
+
+  <!-- Header -->
+  <rect x="20" y="16" width="114" height="22" rx="11" fill="#15803D"/>
+  <text x="77" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">FINAL HANDOFF</text>
+  <text x="146" y="31" class="sans" font-size="13" font-weight="600" fill="#F3F4F6">2-Screen Clickable Prototype + Exact Design Spec</text>
+  <text x="900" y="31" text-anchor="end" class="mono" font-size="11" fill="#9CA3AF">Swiss Civic · Split Hero · 160ms Snap</text>
+  <line x1="20" y1="50" x2="900" y2="50" stroke="#232834"/>
+
+  <!-- SCREEN 1: Overview (Split Hero + Live Drill) -->
+  <g transform="translate(20, 64)">
+    <rect width="500" height="246" rx="8" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <!-- Nav -->
+    <text x="18" y="25" class="sans" font-size="11" font-weight="800" fill="#111111">PARLA</text>
+    <text x="64" y="25" class="mono" font-size="8.5" fill="#525866">/ SPOKEN INSTITUTE</text>
+    <text x="255" y="25" class="mono" font-size="8.5" font-weight="700" fill="#111111">01 OVERVIEW</text>
+    <line x1="255" y1="30" x2="318" y2="30" stroke="#E63946" stroke-width="2"/>
+    <text x="334" y="25" class="mono" font-size="8.5" fill="#525866">02 LIVE DRILL</text>
+    <rect x="412" y="11" width="74" height="20" fill="#111111"/>
+    <text x="449" y="24" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">START 5M &#8594;</text>
+    <line x1="0" y1="37" x2="500" y2="37" stroke="#111111" stroke-width="1.5"/>
+
+    <!-- Left Col -->
+    <text x="18" y="58" class="mono" font-size="8.5" font-weight="700" fill="#E63946">01 / CONVERSATION ENGINE · CEFR A1-C1</text>
+    <text x="18" y="88" class="sans" font-size="25" font-weight="800" letter-spacing="-0.8" fill="#111111">Fluency without</text>
+    <text x="18" y="114" class="sans" font-size="25" font-weight="800" letter-spacing="-0.8" fill="#111111">the fluff.</text>
+    <text x="18" y="133" class="sans" font-size="9.5" fill="#525866">Five-minute spoken drills engineered around real</text>
+    <text x="18" y="146" class="sans" font-size="9.5" fill="#525866">neighborhood dialogues with instant pacing scores.</text>
+
+    <!-- Lang pills -->
+    <rect x="18" y="157" width="66" height="18" fill="#111111"/>
+    <text x="51" y="169" text-anchor="middle" class="mono" font-size="8" fill="#FFFFFF">JP · Japanese</text>
+    <rect x="89" y="157" width="58" height="18" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="118" y="169" text-anchor="middle" class="mono" font-size="8" fill="#111111">ES · Spanish</text>
+    <rect x="152" y="157" width="56" height="18" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="180" y="169" text-anchor="middle" class="mono" font-size="8" fill="#111111">FR · French</text>
+
+    <!-- CTA -->
+    <rect x="18" y="185" width="128" height="24" fill="#E63946"/>
+    <text x="82" y="200" text-anchor="middle" class="sans" font-size="8.5" font-weight="700" fill="#FFFFFF">START 5-MIN VOICE DRILL &#8594;</text>
+    <rect x="152" y="185" width="90" height="24" fill="#FFFFFF" stroke="#111111"/>
+    <text x="197" y="200" text-anchor="middle" class="sans" font-size="8.5" font-weight="700" fill="#111111">TEST LIVE PHRASE</text>
+
+    <!-- Bottom metrics -->
+    <line x1="18" y1="220" x2="482" y2="220" stroke="#D8DCE3"/>
+    <text x="18" y="236" class="mono" font-size="8.5" font-weight="700" fill="#111111">18 Languages</text>
+    <text x="180" y="236" class="mono" font-size="8.5" font-weight="700" fill="#111111">5 Min / Day</text>
+    <text x="340" y="236" class="mono" font-size="8.5" font-weight="700" fill="#111111">&lt;300ms Feedback</text>
+
+    <!-- Right Col Live Drill Card -->
+    <rect x="282" y="50" width="202" height="158" fill="#F4F5F7" stroke="#D8DCE3"/>
+    <rect x="282" y="50" width="4" height="158" fill="#E63946"/>
+    <text x="296" y="68" class="mono" font-size="8" font-weight="700" fill="#E63946">JP · KYOTO CAFÉ</text>
+    <text x="472" y="68" text-anchor="end" class="mono" font-size="8" fill="#525866">05:00</text>
+    <rect x="296" y="76" width="176" height="58" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="304" y="96" class="sans" font-size="11.5" font-weight="700" fill="#111111">「おすすめは何ですか？」</text>
+    <text x="304" y="111" class="mono" font-size="7.5" fill="#525866">Osusume wa nan desu ka?</text>
+    <text x="304" y="125" class="sans" font-size="8" fill="#111111">What do you recommend?</text>
+    <!-- Pitch match badge -->
+    <rect x="296" y="142" width="176" height="24" fill="#FFFFFF" stroke="#111111"/>
+    <text x="304" y="157" class="mono" font-size="8" font-weight="700" fill="#15803D">&#9679; 95% PITCH MATCH</text>
+    <text x="464" y="157" text-anchor="end" class="mono" font-size="8" fill="#525866">136 WPM</text>
+    <rect x="296" y="174" width="110" height="22" fill="#111111"/>
+    <text x="351" y="188" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">SIMULATE VOICE CHECK</text>
+  </g>
+
+  <!-- SCREEN 2: Live 3-Turn Voice Drill -->
+  <g transform="translate(536, 64)">
+    <rect width="364" height="246" rx="8" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="18" y="26" class="mono" font-size="8.5" font-weight="700" fill="#E63946">JP · KYOTO CAFÉ · LIVE DRILL</text>
+    <text x="346" y="26" text-anchor="end" class="mono" font-size="8.5" fill="#111111">TURN 01 / 03</text>
+    <line x1="18" y1="35" x2="346" y2="35" stroke="#111111" stroke-width="1.5"/>
+    <!-- Progress bar -->
+    <rect x="18" y="44" width="328" height="5" fill="#F4F5F7"/>
+    <rect x="18" y="44" width="110" height="5" fill="#E63946"/>
+
+    <!-- Partner prompt -->
+    <rect x="18" y="59" width="328" height="54" fill="#F4F5F7" stroke="#D8DCE3"/>
+    <text x="28" y="75" class="mono" font-size="7.5" fill="#525866">LOCAL PARTNER SAYS:</text>
+    <text x="28" y="92" class="sans" font-size="12" font-weight="700" fill="#111111">「いらっしゃいませ！ご注文は？」</text>
+    <text x="28" y="105" class="mono" font-size="7.5" fill="#525866">Welcome! Have you decided on your order?</text>
+
+    <!-- Reply options -->
+    <text x="18" y="129" class="mono" font-size="7.5" fill="#525866">CHOOSE &amp; SPEAK YOUR REPLY:</text>
+    <rect x="18" y="136" width="158" height="44" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+    <text x="26" y="151" class="mono" font-size="7.5" font-weight="700" fill="#E63946">OPTION 01 · SPEAK</text>
+    <text x="26" y="167" class="sans" font-size="9.5" font-weight="700" fill="#111111">「おすすめは何ですか？」</text>
+
+    <rect x="188" y="136" width="158" height="44" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="196" y="151" class="mono" font-size="7.5" font-weight="700" fill="#E63946">OPTION 02 · SPEAK</text>
+    <text x="196" y="167" class="sans" font-size="9.5" font-weight="700" fill="#111111">「コーヒーを一つください」</text>
+
+    <!-- Instant telemetry bar -->
+    <rect x="18" y="191" width="328" height="41" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+    <text x="28" y="207" class="mono" font-size="8" font-weight="700" fill="#15803D">&#9679; 96% CLARITY · 140 WPM</text>
+    <text x="28" y="222" class="sans" font-size="8.5" fill="#525866">Natural polite phrasing, crisp rising pitch.</text>
+    <rect x="262" y="200" width="74" height="22" fill="#E63946"/>
+    <text x="299" y="214" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">NEXT TURN &#8594;</text>
+  </g>
+</svg>

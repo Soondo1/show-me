@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Round 1: Vibe and Direction - 4 visual directions for Parla language app website">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Iowan Old Style', serif; }
+      .round { font-family: 'Trebuchet MS', 'Arial Rounded MT Bold', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="919" height="339" rx="14" fill="#111318" stroke="#2A2F3A"/>
+
+  <!-- Top Round Header -->
+  <rect x="20" y="16" width="96" height="22" rx="11" fill="#E63946"/>
+  <text x="68" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">ROUND 1 OF 3</text>
+  <text x="128" y="31" class="sans" font-size="13" font-weight="600" fill="#F3F4F6">Vibe &amp; Direction</text>
+  <text x="242" y="31" class="mono" font-size="11" fill="#9CA3AF">/show-me website for a language app</text>
+  <line x1="20" y1="50" x2="900" y2="50" stroke="#232834"/>
+
+  <!-- CARD 1: Sunlit Editorial -->
+  <g transform="translate(20, 64)">
+    <rect width="208" height="252" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="150" rx="7" fill="#FBF7F0"/>
+    <text x="20" y="29" class="serif" font-size="13" font-weight="700" fill="#1E1B18">parla.</text>
+    <text x="188" y="29" text-anchor="end" class="sans" font-size="10" fill="#C84B31">Kyoto · 5m</text>
+    <line x1="20" y1="38" x2="188" y2="38" stroke="#E5DACB"/>
+    <text x="20" y="68" class="serif" font-size="16" font-weight="700" fill="#1E1B18">Speak like you</text>
+    <text x="20" y="88" class="serif" font-size="16" font-weight="700" fill="#1E1B18">live in Kyoto.</text>
+    <rect x="20" y="102" width="168" height="22" rx="4" fill="#F0E7DA"/>
+    <text x="28" y="117" class="serif" font-size="10" fill="#5B5248">「おすすめは何ですか？」</text>
+    <rect x="20" y="131" width="76" height="19" rx="9.5" fill="#C84B31"/>
+    <text x="58" y="144" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#FFFDF9">Try dialogue</text>
+
+    <text x="12" y="178" class="sans" font-size="12" font-weight="700" fill="#F3F4F6">1. Sunlit Editorial</text>
+    <text x="12" y="195" class="mono" font-size="10" fill="#9CA3AF">Fraunces + Jakarta</text>
+    <text x="12" y="213" class="sans" font-size="10" fill="#9CA3AF">Warm paper &amp; calm depth</text>
+    <circle cx="20" cy="233" r="6" fill="#FBF7F0" stroke="#444"/>
+    <circle cx="37" cy="233" r="6" fill="#F0E7DA" stroke="#444"/>
+    <circle cx="54" cy="233" r="6" fill="#1E1B18" stroke="#444"/>
+    <circle cx="71" cy="233" r="6" fill="#C84B31"/>
+  </g>
+
+  <!-- CARD 2: Midnight Studio -->
+  <g transform="translate(244, 64)">
+    <rect width="208" height="252" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="150" rx="7" fill="#0B0E14" stroke="#263245"/>
+    <circle cx="23" cy="25" r="3.5" fill="#A3FF52"/>
+    <text x="31" y="29" class="sans" font-size="11" font-weight="700" fill="#F4F6FA">PARLA</text>
+    <rect x="130" y="17" width="58" height="16" rx="3" fill="#151B26" stroke="#263245"/>
+    <text x="159" y="28" text-anchor="middle" class="mono" font-size="8.5" fill="#A3FF52">94% PITCH</text>
+    <text x="20" y="66" class="sans" font-size="15" font-weight="700" fill="#F4F6FA">Real voice fluency</text>
+    <text x="20" y="85" class="sans" font-size="15" font-weight="700" fill="#A3FF52">in 5 min/day.</text>
+    <!-- Mini waveform -->
+    <rect x="20" y="99" width="168" height="24" rx="4" fill="#151B26"/>
+    <rect x="30" y="111" width="5" height="8" rx="2" fill="#A3FF52" opacity="0.6"/>
+    <rect x="40" y="105" width="5" height="14" rx="2" fill="#A3FF52"/>
+    <rect x="50" y="102" width="5" height="17" rx="2" fill="#A3FF52"/>
+    <rect x="60" y="107" width="5" height="12" rx="2" fill="#A3FF52"/>
+    <rect x="70" y="104" width="5" height="15" rx="2" fill="#A3FF52" opacity="0.8"/>
+    <text x="178" y="114" text-anchor="end" class="mono" font-size="9" fill="#9AA6BC">LIVE VOICE</text>
+    <rect x="20" y="131" width="76" height="19" rx="4" fill="#A3FF52"/>
+    <text x="58" y="144" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#0B0E14">Voice Lab</text>
+
+    <text x="12" y="178" class="sans" font-size="12" font-weight="700" fill="#F3F4F6">2. Midnight Studio</text>
+    <text x="12" y="195" class="mono" font-size="10" fill="#9CA3AF">Space Grotesk + Inter</text>
+    <text x="12" y="213" class="sans" font-size="10" fill="#9CA3AF">Obsidian voice lab energy</text>
+    <circle cx="20" cy="233" r="6" fill="#0B0E14" stroke="#555"/>
+    <circle cx="37" cy="233" r="6" fill="#151B26" stroke="#555"/>
+    <circle cx="54" cy="233" r="6" fill="#F4F6FA"/>
+    <circle cx="71" cy="233" r="6" fill="#A3FF52"/>
+  </g>
+
+  <!-- CARD 3: Playful Pop -->
+  <g transform="translate(468, 64)">
+    <rect width="208" height="252" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="150" rx="7" fill="#FFFDF5" stroke="#171738" stroke-width="2"/>
+    <rect x="18" y="17" width="46" height="18" rx="4" fill="#FFE8A3" stroke="#171738" stroke-width="1.5"/>
+    <text x="41" y="29" text-anchor="middle" class="round" font-size="10" font-weight="700" fill="#171738">Parla!</text>
+    <rect x="126" y="17" width="64" height="18" rx="9" fill="#FF5C8A" stroke="#171738" stroke-width="1.5"/>
+    <text x="158" y="29" text-anchor="middle" class="round" font-size="9" font-weight="700" fill="#FFFFFF">14d streak</text>
+    <text x="20" y="66" class="round" font-size="15.5" font-weight="700" fill="#171738">Chat in Spanish</text>
+    <text x="20" y="85" class="round" font-size="15.5" font-weight="700" fill="#171738">on day one!</text>
+    <rect x="20" y="99" width="96" height="20" rx="6" fill="#FFE8A3" stroke="#171738" stroke-width="1.5"/>
+    <text x="28" y="113" class="round" font-size="9.5" font-weight="700" fill="#171738">¡Hola! ¿Un café?</text>
+    <rect x="22" y="131" width="84" height="20" rx="5" fill="#171738"/>
+    <rect x="20" y="129" width="84" height="20" rx="5" fill="#2E5BFF" stroke="#171738" stroke-width="1.5"/>
+    <text x="62" y="142" text-anchor="middle" class="round" font-size="9.5" font-weight="700" fill="#FFFFFF">Play 3m chat</text>
+
+    <text x="12" y="178" class="sans" font-size="12" font-weight="700" fill="#F3F4F6">3. Playful Pop</text>
+    <text x="12" y="195" class="mono" font-size="10" fill="#9CA3AF">Fredoka + DM Sans</text>
+    <text x="12" y="213" class="sans" font-size="10" fill="#9CA3AF">Tactile outlines &amp; streaks</text>
+    <circle cx="20" cy="233" r="6" fill="#FFFDF5" stroke="#444"/>
+    <circle cx="37" cy="233" r="6" fill="#FFE8A3"/>
+    <circle cx="54" cy="233" r="6" fill="#171738" stroke="#555"/>
+    <circle cx="71" cy="233" r="6" fill="#2E5BFF"/>
+  </g>
+
+  <!-- CARD 4: Swiss Civic (SELECTED) -->
+  <g transform="translate(692, 64)">
+    <rect width="208" height="252" rx="10" fill="#1E181B" stroke="#E63946" stroke-width="2"/>
+    <rect x="8" y="8" width="192" height="150" rx="5" fill="#FFFFFF"/>
+    <text x="20" y="29" class="sans" font-size="11.5" font-weight="800" fill="#111111">PARLA</text>
+    <text x="188" y="29" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#E63946">01 / VOICE</text>
+    <line x1="20" y1="37" x2="188" y2="37" stroke="#111111" stroke-width="1.5"/>
+    <text x="20" y="69" class="sans" font-size="18" font-weight="800" letter-spacing="-0.5" fill="#111111">Fluency without</text>
+    <text x="20" y="90" class="sans" font-size="18" font-weight="800" letter-spacing="-0.5" fill="#111111">the fluff.</text>
+    <text x="20" y="109" class="sans" font-size="9.5" fill="#525866">Structured drills · 18 langs</text>
+    <line x1="20" y1="122" x2="188" y2="122" stroke="#D8DCE3"/>
+    <text x="20" y="143" class="mono" font-size="9.5" font-weight="700" fill="#111111">18 Langs · 5m</text>
+    <rect x="128" y="130" width="60" height="20" fill="#E63946"/>
+    <text x="158" y="143" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#FFFFFF">Start &#8594;</text>
+
+    <text x="12" y="178" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">4. Swiss Civic</text>
+    <rect x="132" y="165" width="66" height="18" rx="9" fill="#E63946"/>
+    <text x="165" y="177" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#FFFFFF">SELECTED</text>
+    <text x="12" y="195" class="mono" font-size="10" fill="#D1D5DB">Helvetica + IBM Mono</text>
+    <text x="12" y="213" class="sans" font-size="10" fill="#D1D5DB">High-contrast 1px grid</text>
+    <circle cx="20" cy="233" r="6" fill="#FFFFFF"/>
+    <circle cx="37" cy="233" r="6" fill="#F4F5F7"/>
+    <circle cx="54" cy="233" r="6" fill="#111111" stroke="#666"/>
+    <circle cx="71" cy="233" r="6" fill="#E63946"/>
+  </g>
+</svg>

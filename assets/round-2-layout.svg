@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="920" height="265" role="img" aria-label="Round 2: Layout and Structure - 4 Swiss Civic layout architectures">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="264" rx="14" fill="#111318" stroke="#2A2F3A"/>
+
+  <!-- Header -->
+  <rect x="20" y="16" width="96" height="22" rx="11" fill="#E63946"/>
+  <text x="68" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">ROUND 2 OF 3</text>
+  <text x="128" y="31" class="sans" font-size="13" font-weight="600" fill="#F3F4F6">Layout &amp; Structure</text>
+  <text x="262" y="31" class="mono" font-size="11" fill="#9CA3AF">Locked Vibe: Swiss Civic (#FFFFFF / #111111 / #E63946)</text>
+  <line x1="20" y1="50" x2="900" y2="50" stroke="#232834"/>
+
+  <!-- 1: Split Hero + Live Drill (SELECTED) -->
+  <g transform="translate(20, 64)">
+    <rect width="208" height="180" rx="10" fill="#1E181B" stroke="#E63946" stroke-width="2"/>
+    <rect x="8" y="8" width="192" height="114" rx="4" fill="#FFFFFF"/>
+    <text x="18" y="23" class="sans" font-size="9.5" font-weight="800" fill="#111111">PARLA</text>
+    <text x="190" y="23" text-anchor="end" class="mono" font-size="7.5" fill="#525866">Method · Plans</text>
+    <line x1="16" y1="29" x2="192" y2="29" stroke="#111111" stroke-width="1.2"/>
+    <!-- Left 60% -->
+    <text x="18" y="52" class="sans" font-size="12" font-weight="800" fill="#111111">Fluency</text>
+    <text x="18" y="66" class="sans" font-size="12" font-weight="800" fill="#111111">without fluff.</text>
+    <rect x="18" y="76" width="46" height="15" fill="#E63946"/>
+    <text x="41" y="86.5" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">Start &#8594;</text>
+    <rect x="68" y="76" width="32" height="15" fill="#FFFFFF" stroke="#D8DCE3"/>
+    <text x="84" y="86.5" text-anchor="middle" class="mono" font-size="7.5" fill="#111111">JP·ES</text>
+    <!-- Right 40% Live Drill -->
+    <rect x="114" y="38" width="76" height="68" fill="#F4F5F7" stroke="#D8DCE3"/>
+    <rect x="114" y="38" width="3" height="68" fill="#E63946"/>
+    <text x="123" y="51" class="mono" font-size="7.5" font-weight="700" fill="#E63946">LIVE DRILL</text>
+    <rect x="123" y="58" width="58" height="6" fill="#111111"/>
+    <rect x="123" y="69" width="44" height="5" fill="#9CA3AF"/>
+    <rect x="123" y="84" width="52" height="14" fill="#111111"/>
+    <text x="149" y="93.5" text-anchor="middle" class="mono" font-size="7" fill="#FFFFFF">CHECK</text>
+
+    <text x="12" y="143" class="sans" font-size="11.5" font-weight="700" fill="#FFFFFF">1. Split Hero + Drill</text>
+    <rect x="132" y="131" width="66" height="17" rx="8.5" fill="#E63946"/>
+    <text x="165" y="142.5" text-anchor="middle" class="sans" font-size="8.5" font-weight="700" fill="#FFFFFF">SELECTED</text>
+    <text x="12" y="163" class="sans" font-size="10" fill="#D1D5DB">60/40 action split + top bar</text>
+  </g>
+
+  <!-- 2: Editorial Index Rail -->
+  <g transform="translate(244, 64)">
+    <rect width="208" height="180" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="114" rx="4" fill="#FFFFFF"/>
+    <rect x="8" y="8" width="62" height="114" rx="4" fill="#F4F5F7"/>
+    <line x1="70" y1="8" x2="70" y2="122" stroke="#111111" stroke-width="1.2"/>
+    <text x="16" y="24" class="sans" font-size="9.5" font-weight="800" fill="#111111">PARLA</text>
+    <text x="16" y="56" class="mono" font-size="8" font-weight="700" fill="#E63946">01 VOICE</text>
+    <text x="16" y="71" class="mono" font-size="8" fill="#525866">02 LANGS</text>
+    <text x="16" y="86" class="mono" font-size="8" fill="#525866">03 CEFR</text>
+    <text x="80" y="46" class="sans" font-size="12" font-weight="800" fill="#111111">Precision</text>
+    <text x="80" y="61" class="sans" font-size="12" font-weight="800" fill="#111111">proficiency.</text>
+    <line x1="80" y1="92" x2="190" y2="92" stroke="#D8DCE3"/>
+    <text x="80" y="109" class="mono" font-size="8" fill="#111111">18 Langs</text>
+    <text x="190" y="109" text-anchor="end" class="sans" font-size="8.5" font-weight="700" fill="#E63946">Enroll &#8594;</text>
+
+    <text x="12" y="143" class="sans" font-size="11.5" font-weight="700" fill="#F3F4F6">2. Editorial Index Rail</text>
+    <text x="12" y="163" class="sans" font-size="10" fill="#9CA3AF">Left numbered rail + canvas</text>
+  </g>
+
+  <!-- 3: Swiss Bento Grid -->
+  <g transform="translate(468, 64)">
+    <rect width="208" height="180" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="114" rx="4" fill="#FFFFFF"/>
+    <text x="16" y="23" class="sans" font-size="9.5" font-weight="800" fill="#111111">PARLA</text>
+    <rect x="162" y="13" width="30" height="14" fill="#111111"/>
+    <text x="177" y="22.5" text-anchor="middle" class="sans" font-size="7.5" font-weight="700" fill="#FFFFFF">Start</text>
+    <rect x="16" y="33" width="104" height="81" fill="#F4F5F7"/>
+    <text x="24" y="54" class="sans" font-size="11" font-weight="800" fill="#111111">Speak daily.</text>
+    <text x="24" y="68" class="sans" font-size="11" font-weight="800" fill="#111111">Track fluency.</text>
+    <rect x="24" y="86" width="44" height="16" fill="#E63946"/>
+    <text x="46" y="96.5" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">Try 5m</text>
+    <rect x="126" y="33" width="66" height="38" fill="#111111"/>
+    <text x="134" y="55" class="mono" font-size="9" font-weight="700" fill="#FFFFFF">A1&#8594;C1</text>
+    <circle cx="182" cy="52" r="3" fill="#E63946"/>
+    <rect x="126" y="77" width="66" height="37" fill="#F4F5F7"/>
+    <text x="134" y="99" class="mono" font-size="9" fill="#111111">18 Langs</text>
+
+    <text x="12" y="143" class="sans" font-size="11.5" font-weight="700" fill="#F3F4F6">3. Swiss Bento Grid</text>
+    <text x="12" y="163" class="sans" font-size="10" fill="#9CA3AF">Modular 1px tiles above fold</text>
+  </g>
+
+  <!-- 4: Centered Statement -->
+  <g transform="translate(692, 64)">
+    <rect width="208" height="180" rx="10" fill="#181C24" stroke="#2A2F3A"/>
+    <rect x="8" y="8" width="192" height="114" rx="4" fill="#FFFFFF"/>
+    <text x="16" y="23" class="sans" font-size="9.5" font-weight="800" fill="#111111">PARLA</text>
+    <text x="192" y="23" text-anchor="end" class="mono" font-size="8" fill="#525866">MENU</text>
+    <text x="104" y="56" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#111111">Fluency without fluff.</text>
+    <rect x="44" y="67" width="72" height="18" fill="#FFFFFF" stroke="#111111"/>
+    <text x="80" y="79" text-anchor="middle" class="mono" font-size="8" fill="#111111">Japanese</text>
+    <rect x="116" y="67" width="48" height="18" fill="#E63946"/>
+    <text x="140" y="79" text-anchor="middle" class="sans" font-size="8" font-weight="700" fill="#FFFFFF">Begin &#8594;</text>
+    <line x1="16" y1="98" x2="192" y2="98" stroke="#D8DCE3"/>
+    <text x="45" y="112" text-anchor="middle" class="mono" font-size="7.5" fill="#525866">01 Speak</text>
+    <text x="104" y="112" text-anchor="middle" class="mono" font-size="7.5" fill="#525866">02 Score</text>
+    <text x="163" y="112" text-anchor="middle" class="mono" font-size="7.5" fill="#525866">03 Retain</text>
+
+    <text x="12" y="143" class="sans" font-size="11.5" font-weight="700" fill="#F3F4F6">4. Centered Statement</text>
+    <text x="12" y="163" class="sans" font-size="10" fill="#9CA3AF">Focal CTA + 3-step footer bar</text>
+  </g>
+</svg>
